@@ -1,0 +1,602 @@
+{
+  "rows": [
+    {
+      "sector": "south",
+      "model": "common",
+      "case": "main",
+      "best_au": 800.0,
+      "int68_low_au": 640.0,
+      "int68_high_au": 980.0,
+      "int95_low_au": 480.0,
+      "int95_high_au": 1180.0,
+      "chi2_per_dof": 62.97262606228084,
+      "dof": 56
+    },
+    {
+      "sector": "south",
+      "model": "common",
+      "case": "lower separation",
+      "best_au": 1040.0,
+      "int68_low_au": 420.0,
+      "int68_high_au": 1260.0,
+      "int95_low_au": 0.0,
+      "int95_high_au": 1400.0,
+      "chi2_per_dof": 63.93299359301047,
+      "dof": 56
+    },
+    {
+      "sector": "south",
+      "model": "common",
+      "case": "upper separation",
+      "best_au": 480.0,
+      "int68_low_au": 340.0,
+      "int68_high_au": 700.0,
+      "int95_low_au": 240.0,
+      "int95_high_au": 900.0,
+      "chi2_per_dof": 49.18170369095201,
+      "dof": 56
+    },
+    {
+      "sector": "south",
+      "model": "common",
+      "case": "degree 3",
+      "best_au": 1180.0,
+      "int68_low_au": 920.0,
+      "int68_high_au": 1400.0,
+      "int95_low_au": 240.0,
+      "int95_high_au": 1400.0,
+      "chi2_per_dof": 74.36232544840531,
+      "dof": 57
+    },
+    {
+      "sector": "south",
+      "model": "common",
+      "case": "degree 5",
+      "best_au": 800.0,
+      "int68_low_au": 640.0,
+      "int68_high_au": 980.0,
+      "int95_low_au": 480.0,
+      "int95_high_au": 1400.0,
+      "chi2_per_dof": 63.926683079660066,
+      "dof": 55
+    },
+    {
+      "sector": "south",
+      "model": "common",
+      "case": "second set of starts",
+      "best_au": 800.0,
+      "int68_low_au": 640.0,
+      "int68_high_au": 980.0,
+      "int95_low_au": 480.0,
+      "int95_high_au": 1180.0,
+      "chi2_per_dof": 62.972626062280824,
+      "dof": 56
+    },
+    {
+      "sector": "south",
+      "model": "log",
+      "case": "main",
+      "best_au": 1400.0,
+      "int68_low_au": 1160.0,
+      "int68_high_au": 1400.0,
+      "int95_low_au": 600.0,
+      "int95_high_au": 1400.0,
+      "chi2_per_dof": 60.97148814375182,
+      "dof": 55
+    },
+    {
+      "sector": "south",
+      "model": "log",
+      "case": "lower separation",
+      "best_au": 0.0,
+      "int68_low_au": 0.0,
+      "int68_high_au": 1400.0,
+      "int95_low_au": 0.0,
+      "int95_high_au": 1400.0,
+      "chi2_per_dof": 62.97297508915467,
+      "dof": 55
+    },
+    {
+      "sector": "south",
+      "model": "log",
+      "case": "upper separation",
+      "best_au": 1400.0,
+      "int68_low_au": 840.0,
+      "int68_high_au": 1400.0,
+      "int95_low_au": 0.0,
+      "int95_high_au": 1400.0,
+      "chi2_per_dof": 48.690385152356065,
+      "dof": 55
+    },
+    {
+      "sector": "south",
+      "model": "log",
+      "case": "degree 3",
+      "best_au": 1400.0,
+      "int68_low_au": 840.0,
+      "int68_high_au": 1400.0,
+      "int95_low_au": 0.0,
+      "int95_high_au": 1400.0,
+      "chi2_per_dof": 75.10988598457541,
+      "dof": 56
+    },
+    {
+      "sector": "south",
+      "model": "log",
+      "case": "degree 5",
+      "best_au": 1380.0,
+      "int68_low_au": 1140.0,
+      "int68_high_au": 1380.0,
+      "int95_low_au": 560.0,
+      "int95_high_au": 1400.0,
+      "chi2_per_dof": 62.040227639356026,
+      "dof": 54
+    },
+    {
+      "sector": "south",
+      "model": "log",
+      "case": "second set of starts",
+      "best_au": 1400.0,
+      "int68_low_au": 1160.0,
+      "int68_high_au": 1400.0,
+      "int95_low_au": 600.0,
+      "int95_high_au": 1400.0,
+      "chi2_per_dof": 60.97148814375527,
+      "dof": 55
+    },
+    {
+      "sector": "south",
+      "model": "bounded 0.25 yr",
+      "case": "main",
+      "best_au": 800.0,
+      "int68_low_au": 640.0,
+      "int68_high_au": 940.0,
+      "int95_low_au": 500.0,
+      "int95_high_au": 1120.0,
+      "chi2_per_dof": 56.67200598057498,
+      "dof": 56
+    },
+    {
+      "sector": "south",
+      "model": "bounded 0.25 yr",
+      "case": "lower separation",
+      "best_au": 940.0,
+      "int68_low_au": 740.0,
+      "int68_high_au": 1120.0,
+      "int95_low_au": 0.0,
+      "int95_high_au": 1400.0,
+      "chi2_per_dof": 59.27207448386643,
+      "dof": 56
+    },
+    {
+      "sector": "south",
+      "model": "bounded 0.25 yr",
+      "case": "upper separation",
+      "best_au": 620.0,
+      "int68_low_au": 500.0,
+      "int68_high_au": 760.0,
+      "int95_low_au": 320.0,
+      "int95_high_au": 920.0,
+      "chi2_per_dof": 44.71428547570843,
+      "dof": 56
+    },
+    {
+      "sector": "south",
+      "model": "bounded 0.25 yr",
+      "case": "degree 3",
+      "best_au": 1100.0,
+      "int68_low_au": 860.0,
+      "int68_high_au": 1400.0,
+      "int95_low_au": 300.0,
+      "int95_high_au": 1400.0,
+      "chi2_per_dof": 70.57969128510263,
+      "dof": 57
+    },
+    {
+      "sector": "south",
+      "model": "bounded 0.25 yr",
+      "case": "degree 5",
+      "best_au": 800.0,
+      "int68_low_au": 660.0,
+      "int68_high_au": 960.0,
+      "int95_low_au": 520.0,
+      "int95_high_au": 1380.0,
+      "chi2_per_dof": 56.72672614288726,
+      "dof": 55
+    },
+    {
+      "sector": "south",
+      "model": "bounded 0.25 yr",
+      "case": "second set of starts",
+      "best_au": 800.0,
+      "int68_low_au": 640.0,
+      "int68_high_au": 940.0,
+      "int95_low_au": 500.0,
+      "int95_high_au": 1120.0,
+      "chi2_per_dof": 56.67200598057555,
+      "dof": 56
+    },
+    {
+      "sector": "south",
+      "model": "bounded 0.5 yr",
+      "case": "main",
+      "best_au": 780.0,
+      "int68_low_au": 640.0,
+      "int68_high_au": 940.0,
+      "int95_low_au": 440.0,
+      "int95_high_au": 1120.0,
+      "chi2_per_dof": 53.265953494230246,
+      "dof": 56
+    },
+    {
+      "sector": "north",
+      "model": "common",
+      "case": "main",
+      "best_au": 680.0,
+      "int68_low_au": 560.0,
+      "int68_high_au": 800.0,
+      "int95_low_au": 420.0,
+      "int95_high_au": 940.0,
+      "chi2_per_dof": 20.213015897142416,
+      "dof": 56
+    },
+    {
+      "sector": "north",
+      "model": "common",
+      "case": "lower separation",
+      "best_au": 540.0,
+      "int68_low_au": 420.0,
+      "int68_high_au": 640.0,
+      "int95_low_au": 320.0,
+      "int95_high_au": 760.0,
+      "chi2_per_dof": 13.361183747383166,
+      "dof": 56
+    },
+    {
+      "sector": "north",
+      "model": "common",
+      "case": "upper separation",
+      "best_au": 960.0,
+      "int68_low_au": 820.0,
+      "int68_high_au": 1120.0,
+      "int95_low_au": 680.0,
+      "int95_high_au": 1280.0,
+      "chi2_per_dof": 19.82077420251946,
+      "dof": 56
+    },
+    {
+      "sector": "north",
+      "model": "common",
+      "case": "degree 3",
+      "best_au": 680.0,
+      "int68_low_au": 560.0,
+      "int68_high_au": 800.0,
+      "int95_low_au": 420.0,
+      "int95_high_au": 960.0,
+      "chi2_per_dof": 20.760356160506554,
+      "dof": 57
+    },
+    {
+      "sector": "north",
+      "model": "common",
+      "case": "degree 5",
+      "best_au": 660.0,
+      "int68_low_au": 520.0,
+      "int68_high_au": 780.0,
+      "int95_low_au": 400.0,
+      "int95_high_au": 940.0,
+      "chi2_per_dof": 20.474602132618916,
+      "dof": 55
+    },
+    {
+      "sector": "north",
+      "model": "common",
+      "case": "second set of starts",
+      "best_au": 680.0,
+      "int68_low_au": 560.0,
+      "int68_high_au": 800.0,
+      "int95_low_au": 420.0,
+      "int95_high_au": 940.0,
+      "chi2_per_dof": 20.213015897142586,
+      "dof": 56
+    },
+    {
+      "sector": "north",
+      "model": "log",
+      "case": "main",
+      "best_au": 0.0,
+      "int68_low_au": 0.0,
+      "int68_high_au": 120.0,
+      "int95_low_au": 0.0,
+      "int95_high_au": 520.0,
+      "chi2_per_dof": 18.788563160195913,
+      "dof": 55
+    },
+    {
+      "sector": "north",
+      "model": "log",
+      "case": "lower separation",
+      "best_au": 0.0,
+      "int68_low_au": 0.0,
+      "int68_high_au": 260.0,
+      "int95_low_au": 0.0,
+      "int95_high_au": 820.0,
+      "chi2_per_dof": 13.062472189391508,
+      "dof": 55
+    },
+    {
+      "sector": "north",
+      "model": "log",
+      "case": "upper separation",
+      "best_au": 0.0,
+      "int68_low_au": 0.0,
+      "int68_high_au": 260.0,
+      "int95_low_au": 0.0,
+      "int95_high_au": 1260.0,
+      "chi2_per_dof": 19.08262181945644,
+      "dof": 55
+    },
+    {
+      "sector": "north",
+      "model": "log",
+      "case": "degree 3",
+      "best_au": 0.0,
+      "int68_low_au": 0.0,
+      "int68_high_au": 180.0,
+      "int95_low_au": 0.0,
+      "int95_high_au": 700.0,
+      "chi2_per_dof": 19.799286268816967,
+      "dof": 56
+    },
+    {
+      "sector": "north",
+      "model": "log",
+      "case": "degree 5",
+      "best_au": 0.0,
+      "int68_low_au": 0.0,
+      "int68_high_au": 120.0,
+      "int95_low_au": 0.0,
+      "int95_high_au": 460.0,
+      "chi2_per_dof": 18.915273428628684,
+      "dof": 54
+    },
+    {
+      "sector": "north",
+      "model": "log",
+      "case": "second set of starts",
+      "best_au": 0.0,
+      "int68_low_au": 0.0,
+      "int68_high_au": 120.0,
+      "int95_low_au": 0.0,
+      "int95_high_au": 520.0,
+      "chi2_per_dof": 18.788563160211137,
+      "dof": 55
+    },
+    {
+      "sector": "north",
+      "model": "bounded 0.25 yr",
+      "case": "main",
+      "best_au": 560.0,
+      "int68_low_au": 420.0,
+      "int68_high_au": 680.0,
+      "int95_low_au": 300.0,
+      "int95_high_au": 840.0,
+      "chi2_per_dof": 17.688472721393477,
+      "dof": 56
+    },
+    {
+      "sector": "north",
+      "model": "bounded 0.25 yr",
+      "case": "lower separation",
+      "best_au": 380.0,
+      "int68_low_au": 280.0,
+      "int68_high_au": 520.0,
+      "int95_low_au": 180.0,
+      "int95_high_au": 700.0,
+      "chi2_per_dof": 12.160050566429504,
+      "dof": 56
+    },
+    {
+      "sector": "north",
+      "model": "bounded 0.25 yr",
+      "case": "upper separation",
+      "best_au": 760.0,
+      "int68_low_au": 620.0,
+      "int68_high_au": 940.0,
+      "int95_low_au": 500.0,
+      "int95_high_au": 1200.0,
+      "chi2_per_dof": 18.619171837001467,
+      "dof": 56
+    },
+    {
+      "sector": "north",
+      "model": "bounded 0.25 yr",
+      "case": "degree 3",
+      "best_au": 540.0,
+      "int68_low_au": 420.0,
+      "int68_high_au": 700.0,
+      "int95_low_au": 280.0,
+      "int95_high_au": 840.0,
+      "chi2_per_dof": 18.815818266439997,
+      "dof": 57
+    },
+    {
+      "sector": "north",
+      "model": "bounded 0.25 yr",
+      "case": "degree 5",
+      "best_au": 520.0,
+      "int68_low_au": 400.0,
+      "int68_high_au": 640.0,
+      "int95_low_au": 280.0,
+      "int95_high_au": 800.0,
+      "chi2_per_dof": 17.601402552980662,
+      "dof": 55
+    },
+    {
+      "sector": "north",
+      "model": "bounded 0.25 yr",
+      "case": "second set of starts",
+      "best_au": 560.0,
+      "int68_low_au": 420.0,
+      "int68_high_au": 680.0,
+      "int95_low_au": 300.0,
+      "int95_high_au": 840.0,
+      "chi2_per_dof": 17.68847272139292,
+      "dof": 56
+    },
+    {
+      "sector": "north",
+      "model": "bounded 0.5 yr",
+      "case": "main",
+      "best_au": 520.0,
+      "int68_low_au": 400.0,
+      "int68_high_au": 640.0,
+      "int95_low_au": 280.0,
+      "int95_high_au": 780.0,
+      "chi2_per_dof": 15.966278841308034,
+      "dof": 56
+    }
+  ],
+  "synthetic_check": {
+    "true_path_au": 300.0,
+    "n_series": 40,
+    "mean_best_au": 273.0,
+    "sd_best_au": 29.512709126747414,
+    "coverage68": 0.35,
+    "coverage95": 0.8
+  },
+  "main": {
+    "south|common": {
+      "best_au": 800.0,
+      "int68_au": [
+        640.0,
+        980.0
+      ],
+      "int95_au": [
+        480.0,
+        1180.0
+      ],
+      "chi2_per_dof": 62.97262606228084,
+      "fitted_delay_terms": []
+    },
+    "south|log": {
+      "best_au": 1400.0,
+      "int68_au": [
+        1160.0,
+        1400.0
+      ],
+      "int95_au": [
+        600.0,
+        1400.0
+      ],
+      "chi2_per_dof": 60.97148814375182,
+      "fitted_delay_terms": [
+        2.5311145225953826
+      ]
+    },
+    "south|bounded 0.25 yr": {
+      "best_au": 800.0,
+      "int68_au": [
+        640.0,
+        940.0
+      ],
+      "int95_au": [
+        500.0,
+        1120.0
+      ],
+      "chi2_per_dof": 56.67200598057498,
+      "fitted_delay_terms": [
+        -0.24999999999999997,
+        0.24999999999999997,
+        -0.24999999999999997,
+        0.24999999999999784,
+        0.24999999999999997
+      ]
+    },
+    "south|bounded 0.5 yr": {
+      "best_au": 780.0,
+      "int68_au": [
+        640.0,
+        940.0
+      ],
+      "int95_au": [
+        440.0,
+        1120.0
+      ],
+      "chi2_per_dof": 53.265953494230246,
+      "fitted_delay_terms": [
+        -0.49999999999999994,
+        0.49999999999999994,
+        -0.49999999999999994,
+        0.20724278981809463,
+        0.49999999999999745
+      ]
+    },
+    "north|common": {
+      "best_au": 680.0,
+      "int68_au": [
+        560.0,
+        800.0
+      ],
+      "int95_au": [
+        420.0,
+        940.0
+      ],
+      "chi2_per_dof": 20.213015897142416,
+      "fitted_delay_terms": []
+    },
+    "north|log": {
+      "best_au": 0.0,
+      "int68_au": [
+        0.0,
+        120.0
+      ],
+      "int95_au": [
+        0.0,
+        520.0
+      ],
+      "chi2_per_dof": 18.788563160195913,
+      "fitted_delay_terms": [
+        -2.407695034553044
+      ]
+    },
+    "north|bounded 0.25 yr": {
+      "best_au": 560.0,
+      "int68_au": [
+        420.0,
+        680.0
+      ],
+      "int95_au": [
+        300.0,
+        840.0
+      ],
+      "chi2_per_dof": 17.688472721393477,
+      "fitted_delay_terms": [
+        0.2499999999999876,
+        -0.24999999999999997,
+        0.24999999999999997,
+        0.02426529634424927,
+        -0.24999999999999997
+      ]
+    },
+    "north|bounded 0.5 yr": {
+      "best_au": 520.0,
+      "int68_au": [
+        400.0,
+        640.0
+      ],
+      "int95_au": [
+        280.0,
+        780.0
+      ],
+      "chi2_per_dof": 15.966278841308034,
+      "fitted_delay_terms": [
+        0.49999999997414235,
+        -0.49999999999999994,
+        0.49999999999999994,
+        0.14795928028812338,
+        -0.49999999999999994
+      ]
+    }
+  }
+}

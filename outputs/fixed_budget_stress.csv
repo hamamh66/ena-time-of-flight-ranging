@@ -1,0 +1,433 @@
+layout,years,profile,p,cadence,allocation_index,window_fraction,sigma_au
+IBEX-Hi,5,step,1,0.25,0,0.15,101.15335016118865
+IBEX-Hi,5,step,1,0.25,0,0.5,55.58385676431926
+IBEX-Hi,5,step,1,0.25,0,0.85,177.8514272561056
+IBEX-Hi,5,step,1,0.25,1,0.15,97.66415645969816
+IBEX-Hi,5,step,1,0.25,1,0.5,57.18610452861038
+IBEX-Hi,5,step,1,0.25,1,0.85,205.1709026014167
+IBEX-Hi,5,step,1,0.5,0,0.15,111.26821509549106
+IBEX-Hi,5,step,1,0.5,0,0.5,56.71132495291244
+IBEX-Hi,5,step,1,0.5,0,0.85,198.10900775311174
+IBEX-Hi,5,step,1,0.5,1,0.15,105.07121806599554
+IBEX-Hi,5,step,1,0.5,1,0.5,58.35081771579176
+IBEX-Hi,5,step,1,0.5,1,0.85,235.60625293617693
+IBEX-Hi,5,step,1,1.0,0,0.15,208.82498129765168
+IBEX-Hi,5,step,1,1.0,0,0.5,62.06346575764208
+IBEX-Hi,5,step,1,1.0,0,0.85,407.8824065549571
+IBEX-Hi,5,step,1,1.0,1,0.15,172.11727019855206
+IBEX-Hi,5,step,1,1.0,1,0.5,63.51614065868375
+IBEX-Hi,5,step,1,1.0,1,0.85,560.3577390056531
+IBEX-Hi,5,step,2,0.25,0,0.15,725.6073401818061
+IBEX-Hi,5,step,2,0.25,0,0.5,407.3838249747596
+IBEX-Hi,5,step,2,0.25,0,0.85,1365.304044321228
+IBEX-Hi,5,step,2,0.25,1,0.15,821.249452917137
+IBEX-Hi,5,step,2,0.25,1,0.5,440.25279952655484
+IBEX-Hi,5,step,2,0.25,1,0.85,1420.082492070876
+IBEX-Hi,5,step,2,0.5,0,0.15,789.5694282133644
+IBEX-Hi,5,step,2,0.5,0,0.5,415.1370240187571
+IBEX-Hi,5,step,2,0.5,0,0.85,1540.3414967504727
+IBEX-Hi,5,step,2,0.5,1,0.15,895.7122914898423
+IBEX-Hi,5,step,2,0.5,1,0.5,448.6515349542395
+IBEX-Hi,5,step,2,0.5,1,0.85,1614.8311305346706
+IBEX-Hi,5,step,2,1.0,0,0.15,1231.3595706901835
+IBEX-Hi,5,step,2,1.0,0,0.5,445.6838756749463
+IBEX-Hi,5,step,2,1.0,0,0.85,2738.43890012061
+IBEX-Hi,5,step,2,1.0,1,0.15,1421.378796682093
+IBEX-Hi,5,step,2,1.0,1,0.5,483.3474034567844
+IBEX-Hi,5,step,2,1.0,1,0.85,3023.860217677624
+IBEX-Hi,5,cycle,1,0.25,0,0.15,42.2650997980925
+IBEX-Hi,5,cycle,1,0.25,0,0.5,51.69043906666956
+IBEX-Hi,5,cycle,1,0.25,0,0.85,27.890156067325147
+IBEX-Hi,5,cycle,1,0.25,1,0.15,42.419054382728696
+IBEX-Hi,5,cycle,1,0.25,1,0.5,54.52961787402512
+IBEX-Hi,5,cycle,1,0.25,1,0.85,30.01124793694712
+IBEX-Hi,5,cycle,1,0.5,0,0.15,42.89996715997602
+IBEX-Hi,5,cycle,1,0.5,0,0.5,52.58018386169067
+IBEX-Hi,5,cycle,1,0.5,0,0.85,28.151857847261976
+IBEX-Hi,5,cycle,1,0.5,1,0.15,43.03878292311156
+IBEX-Hi,5,cycle,1,0.5,1,0.5,55.47653372867655
+IBEX-Hi,5,cycle,1,0.5,1,0.85,30.312500715625326
+IBEX-Hi,5,cycle,1,1.0,0,0.15,45.76857548580522
+IBEX-Hi,5,cycle,1,1.0,0,0.5,56.61464810054753
+IBEX-Hi,5,cycle,1,1.0,0,0.85,29.31444815275426
+IBEX-Hi,5,cycle,1,1.0,1,0.15,45.83759351996852
+IBEX-Hi,5,cycle,1,1.0,1,0.5,59.771675312297326
+IBEX-Hi,5,cycle,1,1.0,1,0.85,31.654539954476366
+IBEX-Hi,5,cycle,2,0.25,0,0.15,303.93775124554725
+IBEX-Hi,5,cycle,2,0.25,0,0.5,399.12977482128235
+IBEX-Hi,5,cycle,2,0.25,0,0.85,220.77127564509584
+IBEX-Hi,5,cycle,2,0.25,1,0.15,324.5155935835693
+IBEX-Hi,5,cycle,2,0.25,1,0.5,440.09287790849646
+IBEX-Hi,5,cycle,2,0.25,1,0.85,247.3218506398576
+IBEX-Hi,5,cycle,2,0.5,0,0.15,308.3933059122623
+IBEX-Hi,5,cycle,2,0.5,0,0.5,406.10018862713696
+IBEX-Hi,5,cycle,2,0.5,0,0.85,223.08088223566867
+IBEX-Hi,5,cycle,2,0.5,1,0.15,329.16301538700424
+IBEX-Hi,5,cycle,2,0.5,1,0.5,447.8115105477716
+IBEX-Hi,5,cycle,2,0.5,1,0.85,250.0254744466885
+IBEX-Hi,5,cycle,2,1.0,0,0.15,328.531814931993
+IBEX-Hi,5,cycle,2,1.0,0,0.5,437.7258147972315
+IBEX-Hi,5,cycle,2,1.0,0,0.85,233.39613211434622
+IBEX-Hi,5,cycle,2,1.0,1,0.15,350.15469142393033
+IBEX-Hi,5,cycle,2,1.0,1,0.5,482.836443013253
+IBEX-Hi,5,cycle,2,1.0,1,0.85,262.12685990242466
+IBEX-Hi,14,step,1,0.25,0,0.15,44.371732111332214
+IBEX-Hi,14,step,1,0.25,0,0.5,37.98340333628803
+IBEX-Hi,14,step,1,0.25,0,0.85,53.33955948689816
+IBEX-Hi,14,step,1,0.25,1,0.15,46.10267988542123
+IBEX-Hi,14,step,1,0.25,1,0.5,39.363197752746814
+IBEX-Hi,14,step,1,0.25,1,0.85,54.80164529417337
+IBEX-Hi,14,step,1,0.5,0,0.15,44.98858958131341
+IBEX-Hi,14,step,1,0.5,0,0.5,38.304847235391065
+IBEX-Hi,14,step,1,0.5,0,0.85,54.41499190641293
+IBEX-Hi,14,step,1,0.5,1,0.15,46.736398196064975
+IBEX-Hi,14,step,1,0.5,1,0.5,39.69868382485615
+IBEX-Hi,14,step,1,0.5,1,0.85,55.95412690997273
+IBEX-Hi,14,step,1,1.0,0,0.15,47.53347897261859
+IBEX-Hi,14,step,1,1.0,0,0.5,39.4720606452755
+IBEX-Hi,14,step,1,1.0,0,0.85,58.97336450089493
+IBEX-Hi,14,step,1,1.0,1,0.15,49.527790158373854
+IBEX-Hi,14,step,1,1.0,1,0.5,40.98108518937454
+IBEX-Hi,14,step,1,1.0,1,0.85,60.985747118983646
+IBEX-Hi,14,step,2,0.25,0,0.15,331.8349604606401
+IBEX-Hi,14,step,2,0.25,0,0.5,280.7912350367943
+IBEX-Hi,14,step,2,0.25,0,0.85,391.8394243017745
+IBEX-Hi,14,step,2,0.25,1,0.15,364.14827074719847
+IBEX-Hi,14,step,2,0.25,1,0.5,305.47860030480234
+IBEX-Hi,14,step,2,0.25,1,0.85,418.7844803658314
+IBEX-Hi,14,step,2,0.5,0,0.15,336.63538587523595
+IBEX-Hi,14,step,2,0.5,0,0.5,283.32466225897787
+IBEX-Hi,14,step,2,0.5,0,0.85,399.6739969207889
+IBEX-Hi,14,step,2,0.5,1,0.15,369.60477865116894
+IBEX-Hi,14,step,2,0.5,1,0.5,308.2854274516064
+IBEX-Hi,14,step,2,0.5,1,0.85,427.04056918858424
+IBEX-Hi,14,step,2,1.0,0,0.15,355.37217957621885
+IBEX-Hi,14,step,2,1.0,0,0.5,293.77281737903706
+IBEX-Hi,14,step,2,1.0,0,0.85,435.24905534369225
+IBEX-Hi,14,step,2,1.0,1,0.15,389.0509426721517
+IBEX-Hi,14,step,2,1.0,1,0.5,319.0375226235735
+IBEX-Hi,14,step,2,1.0,1,0.85,467.47117732356685
+IBEX-Hi,14,cycle,1,0.25,0,0.15,12.250398171583935
+IBEX-Hi,14,cycle,1,0.25,0,0.5,12.17145112875496
+IBEX-Hi,14,cycle,1,0.25,0,0.85,12.184499316650212
+IBEX-Hi,14,cycle,1,0.25,1,0.15,12.676587791134708
+IBEX-Hi,14,cycle,1,0.25,1,0.5,12.604089265248154
+IBEX-Hi,14,cycle,1,0.25,1,0.85,12.672234399260075
+IBEX-Hi,14,cycle,1,0.5,0,0.15,12.281390804096866
+IBEX-Hi,14,cycle,1,0.5,0,0.5,12.200096085133975
+IBEX-Hi,14,cycle,1,0.5,0,0.85,12.213235533939985
+IBEX-Hi,14,cycle,1,0.5,1,0.15,12.708003881886146
+IBEX-Hi,14,cycle,1,0.5,1,0.5,12.633376123198026
+IBEX-Hi,14,cycle,1,0.5,1,0.85,12.702389703617746
+IBEX-Hi,14,cycle,1,1.0,0,0.15,12.406244280928561
+IBEX-Hi,14,cycle,1,1.0,0,0.5,12.315147314231915
+IBEX-Hi,14,cycle,1,1.0,0,0.85,12.328653965966424
+IBEX-Hi,14,cycle,1,1.0,1,0.15,12.834412097789606
+IBEX-Hi,14,cycle,1,1.0,1,0.5,12.750900326279787
+IBEX-Hi,14,cycle,1,1.0,1,0.85,12.823593756162618
+IBEX-Hi,14,cycle,2,0.25,0,0.15,91.42492877241965
+IBEX-Hi,14,cycle,2,0.25,0,0.5,90.89887261341615
+IBEX-Hi,14,cycle,2,0.25,0,0.85,91.61483118361328
+IBEX-Hi,14,cycle,2,0.25,1,0.15,99.75131501344342
+IBEX-Hi,14,cycle,2,0.25,1,0.5,99.2198123762566
+IBEX-Hi,14,cycle,2,0.25,1,0.85,100.27647431590044
+IBEX-Hi,14,cycle,2,0.5,0,0.15,91.64804184487555
+IBEX-Hi,14,cycle,2,0.5,0,0.5,91.1073670278796
+IBEX-Hi,14,cycle,2,0.5,0,0.85,91.83279484063334
+IBEX-Hi,14,cycle,2,0.5,1,0.15,99.99166940468278
+IBEX-Hi,14,cycle,2,0.5,1,0.5,99.44581609207312
+IBEX-Hi,14,cycle,2,0.5,1,0.85,100.51643065648199
+IBEX-Hi,14,cycle,2,1.0,0,0.15,92.54489346686034
+IBEX-Hi,14,cycle,2,1.0,0,0.5,91.94339533082325
+IBEX-Hi,14,cycle,2,1.0,0,0.85,92.7090249954708
+IBEX-Hi,14,cycle,2,1.0,1,0.15,100.95711986998474
+IBEX-Hi,14,cycle,2,1.0,1,0.5,100.35162997450125
+IBEX-Hi,14,cycle,2,1.0,1,0.85,101.48147004972952
+Nine logarithmic bands,5,step,1,0.25,0,0.15,75.73584624133434
+Nine logarithmic bands,5,step,1,0.25,0,0.5,43.374412526342326
+Nine logarithmic bands,5,step,1,0.25,0,0.85,153.47633604758718
+Nine logarithmic bands,5,step,1,0.25,1,0.15,67.51041749342022
+Nine logarithmic bands,5,step,1,0.25,1,0.5,46.99772186106049
+Nine logarithmic bands,5,step,1,0.25,1,0.85,223.43413572126926
+Nine logarithmic bands,5,step,1,0.5,0,0.15,82.83020702705734
+Nine logarithmic bands,5,step,1,0.5,0,0.5,44.51244650586068
+Nine logarithmic bands,5,step,1,0.5,0,0.85,170.01150816788018
+Nine logarithmic bands,5,step,1,0.5,1,0.15,71.37966871595798
+Nine logarithmic bands,5,step,1,0.5,1,0.5,48.31957708833088
+Nine logarithmic bands,5,step,1,0.5,1,0.85,258.47517713944967
+Nine logarithmic bands,5,step,1,1.0,0,0.15,131.81824330465167
+Nine logarithmic bands,5,step,1,1.0,0,0.5,50.03037560837727
+Nine logarithmic bands,5,step,1,1.0,0,0.85,329.2465490923758
+Nine logarithmic bands,5,step,1,1.0,1,0.15,96.04864392576242
+Nine logarithmic bands,5,step,1,1.0,1,0.5,55.245869026217164
+Nine logarithmic bands,5,step,1,1.0,1,0.85,598.9810671880721
+Nine logarithmic bands,5,step,2,0.25,0,0.15,305.52359904407155
+Nine logarithmic bands,5,step,2,0.25,0,0.5,190.1496551139952
+Nine logarithmic bands,5,step,2,0.25,0,0.85,741.5232269010526
+Nine logarithmic bands,5,step,2,0.25,1,0.15,365.19564513234684
+Nine logarithmic bands,5,step,2,0.25,1,0.5,217.16579585824917
+Nine logarithmic bands,5,step,2,0.25,1,0.85,952.9490939436024
+Nine logarithmic bands,5,step,2,0.5,0,0.15,330.6807337364652
+Nine logarithmic bands,5,step,2,0.5,0,0.5,194.3449614729682
+Nine logarithmic bands,5,step,2,0.5,0,0.85,830.6788709714601
+Nine logarithmic bands,5,step,2,0.5,1,0.15,394.48535057743317
+Nine logarithmic bands,5,step,2,0.5,1,0.5,221.96470955704334
+Nine logarithmic bands,5,step,2,0.5,1,0.85,1102.6814287513669
+Nine logarithmic bands,5,step,2,1.0,0,0.15,502.5964491847737
+Nine logarithmic bands,5,step,2,1.0,0,0.5,212.92434927001725
+Nine logarithmic bands,5,step,2,1.0,0,0.85,1406.9896213033674
+Nine logarithmic bands,5,step,2,1.0,1,0.15,593.084512430468
+Nine logarithmic bands,5,step,2,1.0,1,0.5,245.4356304473729
+Nine logarithmic bands,5,step,2,1.0,1,0.85,2155.407246072208
+Nine logarithmic bands,5,cycle,1,0.25,0,0.15,31.895834165860546
+Nine logarithmic bands,5,cycle,1,0.25,0,0.5,34.86800113225345
+Nine logarithmic bands,5,cycle,1,0.25,0,0.85,20.30192566945259
+Nine logarithmic bands,5,cycle,1,0.25,1,0.15,33.06543288455392
+Nine logarithmic bands,5,cycle,1,0.25,1,0.5,39.203055587255584
+Nine logarithmic bands,5,cycle,1,0.25,1,0.85,22.271081782127666
+Nine logarithmic bands,5,cycle,1,0.5,0,0.15,32.37955228699983
+Nine logarithmic bands,5,cycle,1,0.5,0,0.5,35.44363138126905
+Nine logarithmic bands,5,cycle,1,0.5,0,0.85,20.4902491385461
+Nine logarithmic bands,5,cycle,1,0.5,1,0.15,33.54479574297003
+Nine logarithmic bands,5,cycle,1,0.5,1,0.5,39.86359285741865
+Nine logarithmic bands,5,cycle,1,0.5,1,0.85,22.474202997771467
+Nine logarithmic bands,5,cycle,1,1.0,0,0.15,34.56474268138795
+Nine logarithmic bands,5,cycle,1,1.0,0,0.5,38.04959095888149
+Nine logarithmic bands,5,cycle,1,1.0,0,0.85,21.326004740709926
+Nine logarithmic bands,5,cycle,1,1.0,1,0.15,35.70733480762223
+Nine logarithmic bands,5,cycle,1,1.0,1,0.5,42.856765886022366
+Nine logarithmic bands,5,cycle,1,1.0,1,0.85,23.37092929089893
+Nine logarithmic bands,5,cycle,2,0.25,0,0.15,140.1030452979918
+Nine logarithmic bands,5,cycle,2,0.25,0,0.5,167.62095218555805
+Nine logarithmic bands,5,cycle,2,0.25,0,0.85,95.98677740060079
+Nine logarithmic bands,5,cycle,2,0.25,1,0.15,159.23274517358257
+Nine logarithmic bands,5,cycle,2,0.25,1,0.5,196.28129787507268
+Nine logarithmic bands,5,cycle,2,0.25,1,0.85,111.47619167289278
+Nine logarithmic bands,5,cycle,2,0.5,0,0.15,142.13938833911317
+Nine logarithmic bands,5,cycle,2,0.5,0,0.5,170.45198333229936
+Nine logarithmic bands,5,cycle,2,0.5,0,0.85,96.89384700280183
+Nine logarithmic bands,5,cycle,2,0.5,1,0.15,161.5136170798819
+Nine logarithmic bands,5,cycle,2,0.5,1,0.5,199.62139329157722
+Nine logarithmic bands,5,cycle,2,0.5,1,0.85,112.53399149292886
+Nine logarithmic bands,5,cycle,2,1.0,0,0.15,151.32948434394953
+Nine logarithmic bands,5,cycle,2,1.0,0,0.5,183.28124912627385
+Nine logarithmic bands,5,cycle,2,1.0,0,0.85,100.9094222218953
+Nine logarithmic bands,5,cycle,2,1.0,1,0.15,171.8005181436862
+Nine logarithmic bands,5,cycle,2,1.0,1,0.5,214.76059209183552
+Nine logarithmic bands,5,cycle,2,1.0,1,0.85,117.21475925793305
+Nine logarithmic bands,14,step,1,0.25,0,0.15,32.19319887034572
+Nine logarithmic bands,14,step,1,0.25,0,0.5,27.483575640206666
+Nine logarithmic bands,14,step,1,0.25,0,0.85,42.797186029819784
+Nine logarithmic bands,14,step,1,0.25,1,0.15,34.6633053646688
+Nine logarithmic bands,14,step,1,0.25,1,0.5,29.81918930386988
+Nine logarithmic bands,14,step,1,0.25,1,0.85,47.52400401143924
+Nine logarithmic bands,14,step,1,0.5,0,0.15,32.675964472582244
+Nine logarithmic bands,14,step,1,0.5,0,0.5,27.72811610976428
+Nine logarithmic bands,14,step,1,0.5,0,0.85,43.98091421707838
+Nine logarithmic bands,14,step,1,0.5,1,0.15,35.14361730232016
+Nine logarithmic bands,14,step,1,0.5,1,0.5,30.085412075538773
+Nine logarithmic bands,14,step,1,0.5,1,0.85,49.17454050430076
+Nine logarithmic bands,14,step,1,1.0,0,0.15,34.492643282985384
+Nine logarithmic bands,14,step,1,1.0,0,0.5,28.62948229687783
+Nine logarithmic bands,14,step,1,1.0,0,0.85,50.205786319166656
+Nine logarithmic bands,14,step,1,1.0,1,0.15,37.033596405003536
+Nine logarithmic bands,14,step,1,1.0,1,0.5,31.10576498988661
+Nine logarithmic bands,14,step,1,1.0,1,0.85,59.72727997225557
+Nine logarithmic bands,14,step,2,0.25,0,0.15,147.92892861677163
+Nine logarithmic bands,14,step,2,0.25,0,0.5,126.7386693366191
+Nine logarithmic bands,14,step,2,0.25,0,0.85,190.82950105892044
+Nine logarithmic bands,14,step,2,0.25,1,0.15,171.90091526925028
+Nine logarithmic bands,14,step,2,0.25,1,0.5,146.07547091296505
+Nine logarithmic bands,14,step,2,0.25,1,0.85,216.71871339316556
+Nine logarithmic bands,14,step,2,0.5,0,0.15,149.9910528816451
+Nine logarithmic bands,14,step,2,0.5,0,0.5,127.87413070454271
+Nine logarithmic bands,14,step,2,0.5,0,0.85,195.97196714049903
+Nine logarithmic bands,14,step,2,0.5,1,0.15,174.3610423761278
+Nine logarithmic bands,14,step,2,0.5,1,0.5,147.38968621065177
+Nine logarithmic bands,14,step,2,0.5,1,0.85,222.8792498058796
+Nine logarithmic bands,14,step,2,1.0,0,0.15,157.63227010721505
+Nine logarithmic bands,14,step,2,1.0,0,0.5,132.26496336581636
+Nine logarithmic bands,14,step,2,1.0,0,0.85,224.52050779535512
+Nine logarithmic bands,14,step,2,1.0,1,0.15,183.0805115617321
+Nine logarithmic bands,14,step,2,1.0,1,0.5,151.98751246892758
+Nine logarithmic bands,14,step,2,1.0,1,0.85,263.81907471842493
+Nine logarithmic bands,14,cycle,1,0.25,0,0.15,9.034298652571136
+Nine logarithmic bands,14,cycle,1,0.25,0,0.5,8.994924598032446
+Nine logarithmic bands,14,cycle,1,0.25,0,0.85,8.926961741281412
+Nine logarithmic bands,14,cycle,1,0.25,1,0.15,9.764124153888739
+Nine logarithmic bands,14,cycle,1,0.25,1,0.5,9.724541872839227
+Nine logarithmic bands,14,cycle,1,0.25,1,0.85,9.702834788092204
+Nine logarithmic bands,14,cycle,1,0.5,0,0.15,9.058550291161017
+Nine logarithmic bands,14,cycle,1,0.5,0,0.5,9.017374542860656
+Nine logarithmic bands,14,cycle,1,0.5,0,0.85,8.948581726663054
+Nine logarithmic bands,14,cycle,1,0.5,1,0.15,9.789542965290284
+Nine logarithmic bands,14,cycle,1,0.5,1,0.5,9.74823437446522
+Nine logarithmic bands,14,cycle,1,0.5,1,0.85,9.726357954064003
+Nine logarithmic bands,14,cycle,1,1.0,0,0.15,9.15655578450142
+Nine logarithmic bands,14,cycle,1,1.0,0,0.5,9.107797478952275
+Nine logarithmic bands,14,cycle,1,1.0,0,0.85,9.035499581940007
+Nine logarithmic bands,14,cycle,1,1.0,1,0.15,9.892082767725947
+Nine logarithmic bands,14,cycle,1,1.0,1,0.5,9.843528300006295
+Nine logarithmic bands,14,cycle,1,1.0,1,0.85,9.820967384908462
+Nine logarithmic bands,14,cycle,2,0.25,0,0.15,41.475101667040555
+Nine logarithmic bands,14,cycle,2,0.25,0,0.5,41.30394765254584
+Nine logarithmic bands,14,cycle,2,0.25,0,0.85,41.265847984285585
+Nine logarithmic bands,14,cycle,2,0.25,1,0.15,47.76323442610881
+Nine logarithmic bands,14,cycle,2,0.25,1,0.5,47.55649760131496
+Nine logarithmic bands,14,cycle,2,0.25,1,0.85,47.621353378766166
+Nine logarithmic bands,14,cycle,2,0.5,0,0.15,41.582410747282225
+Nine logarithmic bands,14,cycle,2,0.5,0,0.5,41.40414647038331
+Nine logarithmic bands,14,cycle,2,0.5,0,0.85,41.36592778321758
+Nine logarithmic bands,14,cycle,2,0.5,1,0.15,47.88532850063844
+Nine logarithmic bands,14,cycle,2,0.5,1,0.5,47.67079286116214
+Nine logarithmic bands,14,cycle,2,0.5,1,0.85,47.73662342561572
+Nine logarithmic bands,14,cycle,2,1.0,0,0.15,42.01515728081299
+Nine logarithmic bands,14,cycle,2,1.0,0,0.5,41.807081641512745
+Nine logarithmic bands,14,cycle,2,1.0,0,0.85,41.76846730293383
+Nine logarithmic bands,14,cycle,2,1.0,1,0.15,48.3774138633512
+Nine logarithmic bands,14,cycle,2,1.0,1,0.5,48.13021855693302
+Nine logarithmic bands,14,cycle,2,1.0,1,0.85,48.200225204268584
+IMAP nominal channels,5,step,1,0.25,0,0.15,81.86281293301776
+IMAP nominal channels,5,step,1,0.25,0,0.5,43.114362864118675
+IMAP nominal channels,5,step,1,0.25,0,0.85,150.2007153726132
+IMAP nominal channels,5,step,1,0.25,1,0.15,76.20982319321573
+IMAP nominal channels,5,step,1,0.25,1,0.5,49.640097233339056
+IMAP nominal channels,5,step,1,0.25,1,0.85,215.80116708713172
+IMAP nominal channels,5,step,1,0.5,0,0.15,89.89489213791636
+IMAP nominal channels,5,step,1,0.5,0,0.5,44.18769444345542
+IMAP nominal channels,5,step,1,0.5,0,0.85,167.04742943785664
+IMAP nominal channels,5,step,1,0.5,1,0.15,80.68789324287002
+IMAP nominal channels,5,step,1,0.5,1,0.5,50.89571417405801
+IMAP nominal channels,5,step,1,0.5,1,0.85,251.52949945657204
+IMAP nominal channels,5,step,1,1.0,0,0.15,146.2579642179993
+IMAP nominal channels,5,step,1,1.0,0,0.5,49.145022239649634
+IMAP nominal channels,5,step,1,1.0,0,0.85,319.9602247357038
+IMAP nominal channels,5,step,1,1.0,1,0.15,110.12543552852634
+IMAP nominal channels,5,step,1,1.0,1,0.5,56.808112817081636
+IMAP nominal channels,5,step,1,1.0,1,0.85,588.5139561566058
+IMAP nominal channels,5,step,2,0.25,0,0.15,342.3122307039733
+IMAP nominal channels,5,step,2,0.25,0,0.5,203.23457668852743
+IMAP nominal channels,5,step,2,0.25,0,0.85,700.9373606356062
+IMAP nominal channels,5,step,2,0.25,1,0.15,409.5643547742302
+IMAP nominal channels,5,step,2,0.25,1,0.5,237.53153710516585
+IMAP nominal channels,5,step,2,0.25,1,0.85,922.8765924820639
+IMAP nominal channels,5,step,2,0.5,0,0.15,371.2658381569252
+IMAP nominal channels,5,step,2,0.5,0,0.5,207.46861250503008
+IMAP nominal channels,5,step,2,0.5,0,0.85,785.3569288598536
+IMAP nominal channels,5,step,2,0.5,1,0.15,444.1587618795659
+IMAP nominal channels,5,step,2,0.5,1,0.5,242.55310377162573
+IMAP nominal channels,5,step,2,0.5,1,0.85,1061.762726281941
+IMAP nominal channels,5,step,2,1.0,0,0.15,563.475997336461
+IMAP nominal channels,5,step,2,1.0,0,0.5,225.32524153111342
+IMAP nominal channels,5,step,2,1.0,0,0.85,1345.976060911053
+IMAP nominal channels,5,step,2,1.0,1,0.15,682.3647930340785
+IMAP nominal channels,5,step,2,1.0,1,0.5,265.39262503154595
+IMAP nominal channels,5,step,2,1.0,1,0.85,2065.064714818858
+IMAP nominal channels,5,cycle,1,0.25,0,0.15,31.518024527355216
+IMAP nominal channels,5,cycle,1,0.25,0,0.5,36.467444867831006
+IMAP nominal channels,5,cycle,1,0.25,0,0.85,21.09996873868496
+IMAP nominal channels,5,cycle,1,0.25,1,0.15,34.821428541079136
+IMAP nominal channels,5,cycle,1,0.25,1,0.5,43.613563376758506
+IMAP nominal channels,5,cycle,1,0.25,1,0.85,24.59119514782165
+IMAP nominal channels,5,cycle,1,0.5,0,0.15,31.987250497208827
+IMAP nominal channels,5,cycle,1,0.5,0,0.5,37.079608863017235
+IMAP nominal channels,5,cycle,1,0.5,0,0.85,21.30192081554529
+IMAP nominal channels,5,cycle,1,0.5,1,0.15,35.30912556197634
+IMAP nominal channels,5,cycle,1,0.5,1,0.5,44.35573835374916
+IMAP nominal channels,5,cycle,1,0.5,1,0.85,24.814887397132505
+IMAP nominal channels,5,cycle,1,1.0,0,0.15,34.105990769496756
+IMAP nominal channels,5,cycle,1,1.0,0,0.5,39.852380708489676
+IMAP nominal channels,5,cycle,1,1.0,0,0.85,22.197758087444385
+IMAP nominal channels,5,cycle,1,1.0,1,0.15,37.506714012623235
+IMAP nominal channels,5,cycle,1,1.0,1,0.5,47.719502727605686
+IMAP nominal channels,5,cycle,1,1.0,1,0.85,25.799834943707776
+IMAP nominal channels,5,cycle,2,0.25,0,0.15,147.81372716704496
+IMAP nominal channels,5,cycle,2,0.25,0,0.5,184.53416606187105
+IMAP nominal channels,5,cycle,2,0.25,0,0.85,104.22040862297565
+IMAP nominal channels,5,cycle,2,0.25,1,0.15,173.96475783152252
+IMAP nominal channels,5,cycle,2,0.25,1,0.5,216.22329153738312
+IMAP nominal channels,5,cycle,2,0.25,1,0.85,121.51583847715878
+IMAP nominal channels,5,cycle,2,0.5,0,0.15,149.89843010125162
+IMAP nominal channels,5,cycle,2,0.5,0,0.5,187.6738845293917
+IMAP nominal channels,5,cycle,2,0.5,0,0.85,105.18489095278156
+IMAP nominal channels,5,cycle,2,0.5,1,0.15,176.43199728032036
+IMAP nominal channels,5,cycle,2,0.5,1,0.5,219.91081818875236
+IMAP nominal channels,5,cycle,2,0.5,1,0.85,122.65936370425776
+IMAP nominal channels,5,cycle,2,1.0,0,0.15,159.29575896796746
+IMAP nominal channels,5,cycle,2,1.0,0,0.5,201.90407456139943
+IMAP nominal channels,5,cycle,2,1.0,0,0.85,109.44260652814218
+IMAP nominal channels,5,cycle,2,1.0,1,0.15,187.54929738777463
+IMAP nominal channels,5,cycle,2,1.0,1,0.5,236.625498774479
+IMAP nominal channels,5,cycle,2,1.0,1,0.85,127.72232586700956
+IMAP nominal channels,14,step,1,0.25,0,0.15,33.149137436024084
+IMAP nominal channels,14,step,1,0.25,0,0.5,27.930242117064314
+IMAP nominal channels,14,step,1,0.25,0,0.85,41.64319760023143
+IMAP nominal channels,14,step,1,0.25,1,0.15,38.20323715194211
+IMAP nominal channels,14,step,1,0.25,1,0.5,32.53111918627017
+IMAP nominal channels,14,step,1,0.25,1,0.85,48.67738631573077
+IMAP nominal channels,14,step,1,0.5,0,0.15,33.66430959820353
+IMAP nominal channels,14,step,1,0.5,0,0.5,28.177065489872692
+IMAP nominal channels,14,step,1,0.5,0,0.85,42.69549124187318
+IMAP nominal channels,14,step,1,0.5,1,0.15,38.744129584272095
+IMAP nominal channels,14,step,1,0.5,1,0.5,32.81963487870696
+IMAP nominal channels,14,step,1,0.5,1,0.85,50.10485754991321
+IMAP nominal channels,14,step,1,1.0,0,0.15,35.64298553589056
+IMAP nominal channels,14,step,1,1.0,0,0.5,29.098609093878206
+IMAP nominal channels,14,step,1,1.0,0,0.85,48.05180839038698
+IMAP nominal channels,14,step,1,1.0,1,0.15,40.90777533911462
+IMAP nominal channels,14,step,1,1.0,1,0.5,33.940294888417384
+IMAP nominal channels,14,step,1,1.0,1,0.85,58.77499779133368
+IMAP nominal channels,14,step,2,0.25,0,0.15,161.7766756606442
+IMAP nominal channels,14,step,2,0.25,0,0.5,137.47431413922115
+IMAP nominal channels,14,step,2,0.25,0,0.85,198.9698140634432
+IMAP nominal channels,14,step,2,0.25,1,0.15,189.18193782056974
+IMAP nominal channels,14,step,2,0.25,1,0.5,160.45491494297218
+IMAP nominal channels,14,step,2,0.25,1,0.85,234.08426271554043
+IMAP nominal channels,14,step,2,0.5,0,0.15,164.07574815911107
+IMAP nominal channels,14,step,2,0.5,0,0.5,138.69953537479628
+IMAP nominal channels,14,step,2,0.5,0,0.85,203.6798365115641
+IMAP nominal channels,14,step,2,0.5,1,0.15,191.9009310534253
+IMAP nominal channels,14,step,2,0.5,1,0.5,161.8871314982931
+IMAP nominal channels,14,step,2,0.5,1,0.85,240.040162514567
+IMAP nominal channels,14,step,2,1.0,0,0.15,172.83128391343647
+IMAP nominal channels,14,step,2,1.0,0,0.5,143.58992114137953
+IMAP nominal channels,14,step,2,1.0,0,0.85,228.1619954109764
+IMAP nominal channels,14,step,2,1.0,1,0.15,201.4835307449575
+IMAP nominal channels,14,step,2,1.0,1,0.5,167.05604767379398
+IMAP nominal channels,14,step,2,1.0,1,0.85,277.0813315163017
+IMAP nominal channels,14,cycle,1,0.25,0,0.15,9.137343536750764
+IMAP nominal channels,14,cycle,1,0.25,0,0.5,9.096512436771217
+IMAP nominal channels,14,cycle,1,0.25,0,0.85,9.070984330531296
+IMAP nominal channels,14,cycle,1,0.25,1,0.15,10.60778534159705
+IMAP nominal channels,14,cycle,1,0.25,1,0.5,10.565469627726765
+IMAP nominal channels,14,cycle,1,0.25,1,0.85,10.586001334962418
+IMAP nominal channels,14,cycle,1,0.5,0,0.15,9.161307463408692
+IMAP nominal channels,14,cycle,1,0.5,0,0.5,9.118823101550296
+IMAP nominal channels,14,cycle,1,0.5,0,0.85,9.09295030673888
+IMAP nominal channels,14,cycle,1,0.5,1,0.15,10.634834173715921
+IMAP nominal channels,14,cycle,1,0.5,1,0.5,10.590844713900442
+IMAP nominal channels,14,cycle,1,0.5,1,0.85,10.61170209905112
+IMAP nominal channels,14,cycle,1,1.0,0,0.15,9.258043184062236
+IMAP nominal channels,14,cycle,1,1.0,0,0.5,9.20860705310445
+IMAP nominal channels,14,cycle,1,1.0,0,0.85,9.181269127208632
+IMAP nominal channels,14,cycle,1,1.0,1,0.15,10.743836260564468
+IMAP nominal channels,14,cycle,1,1.0,1,0.5,10.692826512818378
+IMAP nominal channels,14,cycle,1,1.0,1,0.85,10.71508366051647
+IMAP nominal channels,14,cycle,2,0.25,0,0.15,44.84349003886608
+IMAP nominal channels,14,cycle,2,0.25,0,0.5,44.65424513327276
+IMAP nominal channels,14,cycle,2,0.25,0,0.85,44.74210058552996
+IMAP nominal channels,14,cycle,2,0.25,1,0.15,52.35517772729116
+IMAP nominal channels,14,cycle,2,0.25,1,0.5,52.111125240468
+IMAP nominal channels,14,cycle,2,0.25,1,0.85,52.192175212652835
+IMAP nominal channels,14,cycle,2,0.5,0,0.15,44.95774893491274
+IMAP nominal channels,14,cycle,2,0.5,0,0.5,44.76136617867606
+IMAP nominal channels,14,cycle,2,0.5,0,0.85,44.85050952808241
+IMAP nominal channels,14,cycle,2,0.5,1,0.15,52.488753583714065
+IMAP nominal channels,14,cycle,2,0.5,1,0.5,52.23605293190601
+IMAP nominal channels,14,cycle,2,0.5,1,0.85,52.31802808330768
+IMAP nominal channels,14,cycle,2,1.0,0,0.15,45.41816662170392
+IMAP nominal channels,14,cycle,2,1.0,0,0.5,45.19188808134762
+IMAP nominal channels,14,cycle,2,1.0,0,0.85,45.28653898343954
+IMAP nominal channels,14,cycle,2,1.0,1,0.15,53.02709245160972
+IMAP nominal channels,14,cycle,2,1.0,1,0.5,52.738193633890035
+IMAP nominal channels,14,cycle,2,1.0,1,0.85,52.82406500206316
