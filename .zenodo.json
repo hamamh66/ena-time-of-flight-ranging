@@ -1,0 +1,10 @@
+{
+  "title": "Resolution limits of time-of-flight ranging with energetic neutral atoms",
+  "upload_type": "software",
+  "description": "Notebook and result files for computing how precisely the ballistic path length to a structure at the heliospheric boundary can be measured from the energy dispersion of energetic neutral atoms: Cramér–Rao bound, separability from energy-dependent source delays, Monte Carlo check, and sensitivity to duration, cadence, passband width and line-of-sight depth.",
+  "creators": [
+    {"name": "Hamam, Habib", "affiliation": "Université de Moncton", "orcid": "0000-0002-5320-1012"}
+  ],
+  "license": "MIT",
+  "keywords": ["heliosphere", "energetic neutral atoms", "IBEX", "IMAP", "Cramér-Rao bound"]
+}

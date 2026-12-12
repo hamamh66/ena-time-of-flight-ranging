@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Resolution limits of time-of-flight ranging with energetic neutral atoms"
+type: software
+authors:
+  - family-names: Hamam
+    given-names: Habib
+    orcid: "https://orcid.org/0000-0002-5320-1012"
+    affiliation: "Université de Moncton"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: MIT
+repository-code: "https://github.com/hamamh66/ena-time-of-flight-ranging"
+keywords:
+  - heliosphere
+  - energetic neutral atoms
+  - IBEX
+  - IMAP
+  - Cramér-Rao bound

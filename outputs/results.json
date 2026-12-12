@@ -1,0 +1,506 @@
+{
+  "seed": 20261211,
+  "spectral_index": 2.0,
+  "eps_ref": 0.05,
+  "contrast_ref": 0.3,
+  "instruments": {
+    "IBEX-Hi": {
+      "centre_keV": [
+        0.71,
+        1.11,
+        1.74,
+        2.73,
+        4.29
+      ],
+      "effective_keV": [
+        0.649,
+        1.051,
+        1.7,
+        2.501,
+        3.948
+      ],
+      "travel_time_per_100au_yr": [
+        1.345,
+        1.057,
+        0.831,
+        0.685,
+        0.545
+      ]
+    },
+    "IMAP-Hi": {
+      "centre_keV": [
+        0.536,
+        0.798,
+        1.186,
+        1.762,
+        2.62,
+        3.895,
+        5.79,
+        8.607,
+        12.795
+      ],
+      "effective_keV": [
+        0.518,
+        0.77,
+        1.145,
+        1.702,
+        2.531,
+        3.762,
+        5.593,
+        8.314,
+        12.359
+      ],
+      "travel_time_per_100au_yr": [
+        1.505,
+        1.234,
+        1.012,
+        0.83,
+        0.681,
+        0.558,
+        0.458,
+        0.376,
+        0.308
+      ]
+    }
+  },
+  "pair_1p74_2p73_au_per_yr_lag": 603.9785355781481,
+  "separability": [
+    {
+      "instrument": "IBEX-Hi",
+      "p": 1,
+      "sigma_Lambda_au_per_yr": 158.3309335442716,
+      "variance_inflation": 1.0
+    },
+    {
+      "instrument": "IBEX-Hi",
+      "p": 2,
+      "sigma_Lambda_au_per_yr": 1193.0916888156062,
+      "variance_inflation": 56.78270740355513
+    },
+    {
+      "instrument": "IBEX-Hi",
+      "p": 3,
+      "sigma_Lambda_au_per_yr": 15891.373187072317,
+      "variance_inflation": 10073.753235816648
+    },
+    {
+      "instrument": "IBEX-Hi",
+      "p": 4,
+      "sigma_Lambda_au_per_yr": 410040.5651410583,
+      "variance_inflation": 6706904.18347151
+    },
+    {
+      "instrument": "IMAP-Hi",
+      "p": 1,
+      "sigma_Lambda_au_per_yr": 86.51869835471572,
+      "variance_inflation": 1.0
+    },
+    {
+      "instrument": "IMAP-Hi",
+      "p": 2,
+      "sigma_Lambda_au_per_yr": 399.82015449214305,
+      "variance_inflation": 21.355483634605942
+    },
+    {
+      "instrument": "IMAP-Hi",
+      "p": 3,
+      "sigma_Lambda_au_per_yr": 2863.7614830025373,
+      "variance_inflation": 1095.6043129817822
+    },
+    {
+      "instrument": "IMAP-Hi",
+      "p": 4,
+      "sigma_Lambda_au_per_yr": 28758.90464233695,
+      "variance_inflation": 110490.4462431943
+    }
+  ],
+  "separability_full_fisher_check": [
+    {
+      "instrument": "IBEX-Hi",
+      "narrowband_ratio": 7.535430140579576,
+      "full_fisher_ratio": 7.391082180658789
+    },
+    {
+      "instrument": "IMAP-Hi",
+      "narrowband_ratio": 4.621199371873707,
+      "full_fisher_ratio": 4.611328455488362
+    }
+  ],
+  "monte_carlo": [
+    {
+      "eps": 0.02,
+      "crb_au": 15.150189232315649,
+      "rmse_au": 15.851860983700695,
+      "bias_au": 1.2401522877928812,
+      "n_ok": 400,
+      "n_failed": 0
+    },
+    {
+      "eps": 0.05,
+      "crb_au": 37.87547308001489,
+      "rmse_au": 38.15291460143837,
+      "bias_au": 0.9628394063989845,
+      "n_ok": 400,
+      "n_failed": 0
+    },
+    {
+      "eps": 0.1,
+      "crb_au": 75.75094616002978,
+      "rmse_au": 80.48819075166412,
+      "bias_au": -0.8911163812185805,
+      "n_ok": 398,
+      "n_failed": 2
+    }
+  ],
+  "ranging_coefficient": [
+    {
+      "instrument": "IBEX-Hi",
+      "duration_yr": 14.0,
+      "profile": "step",
+      "Lambda_au": 150.0,
+      "G_p1_au": 227.25283848008934,
+      "G_p2_au": 1679.6444049943184
+    },
+    {
+      "instrument": "IBEX-Hi",
+      "duration_yr": 14.0,
+      "profile": "step",
+      "Lambda_au": 300.0,
+      "G_p1_au": 243.85336519458804,
+      "G_p2_au": 1744.6641764536248
+    },
+    {
+      "instrument": "IBEX-Hi",
+      "duration_yr": 14.0,
+      "profile": "cycle",
+      "Lambda_au": 150.0,
+      "G_p1_au": 72.94713781873641,
+      "G_p2_au": 544.7493996994623
+    },
+    {
+      "instrument": "IBEX-Hi",
+      "duration_yr": 14.0,
+      "profile": "cycle",
+      "Lambda_au": 300.0,
+      "G_p1_au": 76.65832907224052,
+      "G_p2_au": 566.8422596375476
+    },
+    {
+      "instrument": "IMAP-Hi",
+      "duration_yr": 2.0,
+      "profile": "step",
+      "Lambda_au": 150.0,
+      "G_p1_au": 2333.755475432581,
+      "G_p2_au": 5768.866942905044
+    },
+    {
+      "instrument": "IMAP-Hi",
+      "duration_yr": 2.0,
+      "profile": "step",
+      "Lambda_au": 300.0,
+      "G_p1_au": 6677.259526473737,
+      "G_p2_au": 17801.825211388143
+    },
+    {
+      "instrument": "IMAP-Hi",
+      "duration_yr": 2.0,
+      "profile": "cycle",
+      "Lambda_au": 150.0,
+      "G_p1_au": 1573.7606241915628,
+      "G_p2_au": 7641.627588346871
+    },
+    {
+      "instrument": "IMAP-Hi",
+      "duration_yr": 2.0,
+      "profile": "cycle",
+      "Lambda_au": 300.0,
+      "G_p1_au": 918.9238974547706,
+      "G_p2_au": 5453.499710509609
+    },
+    {
+      "instrument": "IMAP-Hi",
+      "duration_yr": 5.0,
+      "profile": "step",
+      "Lambda_au": 150.0,
+      "G_p1_au": 193.67951915433002,
+      "G_p2_au": 848.7096908182964
+    },
+    {
+      "instrument": "IMAP-Hi",
+      "duration_yr": 5.0,
+      "profile": "step",
+      "Lambda_au": 300.0,
+      "G_p1_au": 340.62065617225534,
+      "G_p2_au": 1572.7502966685872
+    },
+    {
+      "instrument": "IMAP-Hi",
+      "duration_yr": 5.0,
+      "profile": "cycle",
+      "Lambda_au": 150.0,
+      "G_p1_au": 157.93602380236763,
+      "G_p2_au": 759.5555785224095
+    },
+    {
+      "instrument": "IMAP-Hi",
+      "duration_yr": 5.0,
+      "profile": "cycle",
+      "Lambda_au": 300.0,
+      "G_p1_au": 114.88812155472748,
+      "G_p2_au": 610.118167335833
+    },
+    {
+      "instrument": "IMAP-Hi",
+      "duration_yr": 10.0,
+      "profile": "step",
+      "Lambda_au": 150.0,
+      "G_p1_au": 130.0768196913108,
+      "G_p2_au": 599.1002986528929
+    },
+    {
+      "instrument": "IMAP-Hi",
+      "duration_yr": 10.0,
+      "profile": "step",
+      "Lambda_au": 300.0,
+      "G_p1_au": 141.80938122180598,
+      "G_p2_au": 647.7461149989502
+    },
+    {
+      "instrument": "IMAP-Hi",
+      "duration_yr": 10.0,
+      "profile": "cycle",
+      "Lambda_au": 150.0,
+      "G_p1_au": 49.102106611555676,
+      "G_p2_au": 228.24096085086424
+    },
+    {
+      "instrument": "IMAP-Hi",
+      "duration_yr": 10.0,
+      "profile": "cycle",
+      "Lambda_au": 300.0,
+      "G_p1_au": 47.9838805009883,
+      "G_p2_au": 224.6498034629699
+    },
+    {
+      "instrument": "IMAP-Hi",
+      "duration_yr": 14.0,
+      "profile": "step",
+      "Lambda_au": 150.0,
+      "G_p1_au": 122.54268960701616,
+      "G_p2_au": 565.0845915969117
+    },
+    {
+      "instrument": "IMAP-Hi",
+      "duration_yr": 14.0,
+      "profile": "step",
+      "Lambda_au": 300.0,
+      "G_p1_au": 128.0606744931644,
+      "G_p2_au": 587.0809563624074
+    },
+    {
+      "instrument": "IMAP-Hi",
+      "duration_yr": 14.0,
+      "profile": "cycle",
+      "Lambda_au": 150.0,
+      "G_p1_au": 40.18742135197931,
+      "G_p2_au": 184.52374410890545
+    },
+    {
+      "instrument": "IMAP-Hi",
+      "duration_yr": 14.0,
+      "profile": "cycle",
+      "Lambda_au": 300.0,
+      "G_p1_au": 42.005124195502944,
+      "G_p2_au": 191.00477278884156
+    }
+  ],
+  "duration_scan": {
+    "durations_yr": [
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      8.0,
+      10.0,
+      12.0,
+      14.0,
+      18.0,
+      22.0
+    ],
+    "IBEX-Hi|step": [
+      3133.27967247659,
+      778.854958167045,
+      434.5154145910419,
+      332.2935933748511,
+      290.08276738490804,
+      255.42674021490976,
+      240.70141046573056,
+      232.50800910459745,
+      227.25283848008934,
+      220.86704540230045,
+      217.11422637925966
+    ],
+    "IBEX-Hi|cycle": [
+      3194.1034977562485,
+      1074.7242079569717,
+      527.5511793196833,
+      314.35494184695443,
+      212.16907889846175,
+      124.13361224433079,
+      91.33889197972327,
+      78.11433437942783,
+      72.94713781873641,
+      69.36162375474592,
+      58.862665817224226
+    ],
+    "IMAP-Hi|step": [
+      2333.755475432581,
+      546.8425943806947,
+      275.1852880835597,
+      193.67951915433002,
+      162.093735016961,
+      138.8808221496989,
+      130.0768196913108,
+      125.43889529977797,
+      122.54268960701616,
+      119.08607297738172,
+      117.07868426806044
+    ],
+    "IMAP-Hi|cycle": [
+      1573.7606241915628,
+      531.7519641217623,
+      262.7075301072878,
+      157.93602380236763,
+      107.79943421258122,
+      64.83612035283623,
+      49.102106611555676,
+      42.876989183958244,
+      40.18742135197931,
+      37.3340793401006,
+      32.02720080680082
+    ]
+  },
+  "rise_time_scan": {
+    "rise_yr": [
+      0.5,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      6.0
+    ],
+    "IBEX-Hi": [
+      127.2496219226234,
+      160.12156952947208,
+      227.25283848008934,
+      293.51260972308273,
+      363.69839860701177,
+      532.772600152296
+    ],
+    "IMAP-Hi": [
+      64.10439581936525,
+      84.06443605625704,
+      122.54268960701616,
+      159.55089445425358,
+      198.61587955280797,
+      293.1160914785587
+    ]
+  },
+  "cadence_scan": {
+    "cadence_yr": [
+      0.25,
+      0.5,
+      1.0
+    ],
+    "IBEX-Hi": [
+      160.6916768288126,
+      227.25283848008934,
+      319.5653471198827
+    ],
+    "IMAP-Hi": [
+      86.6506458098796,
+      122.54268960701616,
+      172.36115747850312
+    ]
+  },
+  "passband_width_scan": {
+    "fwhm": [
+      0.05,
+      0.2,
+      0.4,
+      0.65,
+      0.9
+    ],
+    "G_au": [
+      230.63241114983472,
+      230.2840901944275,
+      229.23966913542063,
+      227.28297936877473,
+      225.05203196066455
+    ]
+  },
+  "line_of_sight_depth": [
+    {
+      "L_au": 0.0,
+      "G_known_au": 227.25283848008934,
+      "G_fitted_au": 228.2688779203048
+    },
+    {
+      "L_au": 30.0,
+      "G_known_au": 228.3696849759055,
+      "G_fitted_au": 229.39313901179128
+    },
+    {
+      "L_au": 60.0,
+      "G_known_au": 231.6503495852567,
+      "G_fitted_au": 232.70046810447275
+    },
+    {
+      "L_au": 100.0,
+      "G_known_au": 239.05024444406928,
+      "G_fitted_au": 240.16601928805932
+    }
+  ],
+  "saturated_delay": [
+    {
+      "instrument": "IBEX-Hi",
+      "G_au": 9592729.125466881,
+      "condition_number": 325777830665.07635
+    },
+    {
+      "instrument": "IMAP-Hi",
+      "G_au": 1145916844.4062667,
+      "condition_number": 6.122070532123384e+16
+    }
+  ],
+  "source_delay_bias": {
+    "residual_limit_yr": 0.05,
+    "rows": [
+      {
+        "instrument": "IBEX-Hi",
+        "free_delay_terms": 0,
+        "worst_bias_au": 15.452714587702275,
+        "residual_limit_days_for_20au": 23.636623709511642
+      },
+      {
+        "instrument": "IBEX-Hi",
+        "free_delay_terms": 1,
+        "worst_bias_au": 127.80420818162705,
+        "residual_limit_days_for_20au": 2.8578871165253843
+      },
+      {
+        "instrument": "IMAP-Hi",
+        "free_delay_terms": 0,
+        "worst_bias_au": 11.128324937467468,
+        "residual_limit_days_for_20au": 32.821651241531946
+      },
+      {
+        "instrument": "IMAP-Hi",
+        "free_delay_terms": 1,
+        "worst_bias_au": 52.46229509669312,
+        "residual_limit_days_for_20au": 6.96214298910882
+      }
+    ]
+  }
+}
