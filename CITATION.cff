@@ -9,7 +9,7 @@ authors:
     affiliation: "Université de Moncton"
 version: "1.1.0"
 date-released: "2026-12-11"
-doi: "10.5281/zenodo.25109085"
+doi: "10.5281/zenodo.25109084"
 license: MIT
 repository-code: "https://github.com/hamamh66/ena-time-of-flight-ranging"
 keywords:

@@ -41,7 +41,7 @@ To rebuild the sector series, download the release, extract `RibbonSeparation_14
 
 ## Citation
 
-Archived release: [doi:10.5281/zenodo.25109085](https://doi.org/10.5281/zenodo.25109085). See also `CITATION.cff`.
+Archive (all versions): [doi:10.5281/zenodo.25109084](https://doi.org/10.5281/zenodo.25109084). See also `CITATION.cff`.
 
 ## License
 
