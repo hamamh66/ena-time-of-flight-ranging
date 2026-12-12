@@ -33,7 +33,7 @@ Python 3 with NumPy, SciPy and Matplotlib (`pip install -r requirements.txt`). O
 
 ## Citation
 
-See `CITATION.cff`.
+Archived release: [doi:10.5281/zenodo.25109085](https://doi.org/10.5281/zenodo.25109085). See also `CITATION.cff`.
 
 ## License
 
